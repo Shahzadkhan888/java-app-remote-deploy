@@ -1,4 +1,4 @@
-# Jar Upload
+# Java App Remote Deployment
 
 This repository demonstrates how to build a Gradle project, generate a `.jar` file, and upload it to a remote server (Linux droplet)
 
@@ -7,7 +7,7 @@ This repository demonstrates how to build a Gradle project, generate a `.jar` fi
 - Simple Gradle Java project
 - `.jar` built using `./gradlew build`
 
-## Upload Steps
+## Upload & Deployment Steps
 
 1. Build the project:
 
@@ -23,5 +23,8 @@ This repository demonstrates how to build a Gradle project, generate a `.jar` fi
  ssh root@138.68.80.172
 
 4. Run the JAR:
+ 
+ java -jar /opt/java-app-1.0-SNAPSHOT.jar
 
- java -jar java-app.jar 
+ 
+
